@@ -1,6 +1,6 @@
 # 🎓 AWS Solutions Architect Associate (SAA-C03) - Tài Liệu Ôn Thi
 
-> Tài liệu do [VNTechies](https://vntechies.dev) biên soạn, cộng đồng Cloud, DevOps, Data và AI của người Việt.
+> Tài liệu do [Sophie Nguyen Thu Thuy](https://vntechies.dev/authors/sophie) biên soạn cho [VNTechies](https://vntechies.dev), cộng đồng Cloud, DevOps, Data và AI của người Việt.
 >
 > - Chưa biết bắt đầu từ đâu: [Lộ trình học AWS và chứng chỉ theo vai trò](https://vntechies.dev/aws-certification-paths)
 > - Kinh nghiệm thi: [bài viết về SAA-C03](https://vntechies.dev/blog/aws-certs/kinh-nghiem-thi-chung-chi-aws-certified-solutions-architect-associate)
