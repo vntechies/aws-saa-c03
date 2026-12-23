@@ -1,5 +1,11 @@
 # 🎓 AWS Solutions Architect Associate (SAA-C03) - Tài Liệu Ôn Thi
 
+> Tài liệu do [Sophie Nguyen Thu Thuy](https://vntechies.dev/authors/sophie) biên soạn cho [VNTechies](https://vntechies.dev), cộng đồng Cloud, DevOps, Data và AI của người Việt.
+>
+> - Chưa biết bắt đầu từ đâu: [Lộ trình học AWS và chứng chỉ theo vai trò](https://vntechies.dev/aws-certification-paths)
+> - Kinh nghiệm thi: [bài viết về SAA-C03](https://vntechies.dev/blog/aws-certs/kinh-nghiem-thi-chung-chi-aws-certified-solutions-architect-associate)
+> - Cần mentor và lịch học: [Khóa học AWS Solutions Architect Associate](https://vntechies.dev/courses/aws/saa/gioi-thieu)
+
 ## 📌 Giới Thiệu
 
 Đây là bộ tài liệu ôn thi AWS SAA-C03 được tổ chức theo **phương pháp tình huống thực tế** (scenario-based approach), giúp bạn:
@@ -18,22 +24,14 @@
 - **C-kien-truc-web-app.md** - Kiến trúc ứng dụng web (compute, load balancing, auto scaling)
 - **D-kien-truc-luu-tru.md** - Chiến lược lưu trữ và backup (storage patterns)
 - **E-kien-truc-database.md** - Thiết kế database cho các use case khác nhau
-- **F-kien-truc-mang.md** - Thiết kế mạng và kết nối (VPC, hybrid connectivity)
 
-### 🎯 Phần 3: Giải Quyết Bài Toán Cụ Thể
-- **G-toi-uu-chi-phi.md** - Tối ưu hóa chi phí (Cost Optimization - Domain 4)
-- **H-high-availability.md** - Đảm bảo tính sẵn sàng cao (Resilient Architecture - Domain 2)
-- **I-performance-tuning.md** - Tối ưu hiệu năng (High-Performance - Domain 3)
-- **J-disaster-recovery.md** - Khôi phục thảm họa và backup strategies
-
-### 📊 Phần 4: Kịch Bản Thi Thực Tế
+### 📊 Phần 3: Kịch Bản Thi Thực Tế
 - **K-kich-ban-thi.md** - 50+ kịch bản thi thực tế với lời giải chi tiết
 - **L-quyet-dinh-nhanh.md** - Decision trees và flowcharts để chọn dịch vụ
 - **M-keywords-mapping.md** - Từ khóa trong đề thi → Dịch vụ AWS tương ứng
 
-### 🔍 Phần 5: Tham Khảo Nhanh
-- **N-dich-vu-tong-hop.md** - Danh sách tất cả dịch vụ AWS theo domain
-- **O-so-sanh-nhanh.md** - Bảng so sánh các dịch vụ tương tự nhau
+### 🔍 Phần 4: Tham Khảo Nhanh
+- **Q-service-comparisons.md** - Bảng so sánh các dịch vụ tương tự nhau
 
 ## 🎯 Cách Sử Dụng Hiệu Quả
 
@@ -43,18 +41,17 @@
 3. Ghi nhớ **Shared Responsibility Model**
 
 ### Giai Đoạn 2: Học Các Mẫu Kiến Trúc (Tuần 3-4)
-1. Học theo thứ tự: **C → D → E → F** (từ compute đến networking)
+1. Học theo thứ tự: **C → D → E** (từ compute đến database)
 2. Vẽ lại các architecture diagrams
 3. Làm bài tập ở cuối mỗi file
 
 ### Giai Đoạn 3: Luyện Giải Bài Toán (Tuần 5)
-1. Đọc **G, H, I, J** - Học cách áp dụng vào 4 domains của đề thi
-2. Làm **K-kich-ban-thi.md** - Luyện 50+ câu hỏi thực tế
-3. Sử dụng **L-quyet-dinh-nhanh.md** để ra quyết định nhanh
+1. Làm **K-kich-ban-thi.md** - Luyện 50+ câu hỏi thực tế
+2. Sử dụng **L-quyet-dinh-nhanh.md** để ra quyết định nhanh
 
 ### Giai Đoạn 4: Ôn Tập và Thi Thử (Tuần 6)
 1. Xem lại **M-keywords-mapping.md** - Nhận diện từ khóa trong đề
-2. Dùng **N, O** để ôn tập nhanh
+2. Dùng **Q-service-comparisons.md** để ôn tập nhanh
 3. Làm đề thi thử và xem lại phần yếu
 
 ## 📊 Phân Bổ Thời Gian Học
@@ -62,9 +59,9 @@
 | Giai Đoạn | Nội Dung | Thời Gian | Ưu Tiên |
 |-----------|----------|-----------|---------|
 | **Tuần 1-2** | Nền tảng (A, B) | 15-20h | 🔴 Bắt buộc |
-| **Tuần 3-4** | Kiến trúc (C, D, E, F) | 25-30h | 🔴 Bắt buộc |
-| **Tuần 5** | Bài toán (G, H, I, J, K) | 20-25h | 🟠 Quan trọng |
-| **Tuần 6** | Ôn tập (L, M, N, O) | 10-15h | 🟡 Tổng hợp |
+| **Tuần 3-4** | Kiến trúc (C, D, E) | 25-30h | 🔴 Bắt buộc |
+| **Tuần 5** | Bài toán (K) | 20-25h | 🟠 Quan trọng |
+| **Tuần 6** | Ôn tập (L, M, Q) | 10-15h | 🟡 Tổng hợp |
 
 **Tổng thời gian:** 70-90 giờ học
 
@@ -73,22 +70,22 @@
 ### Domain 1: Secure Architectures (30% - ~20 câu)
 - **Mục tiêu:** Trả lời đúng 16-18/20 câu
 - **Tập trung:** IAM, encryption, network security, compliance
-- **File học:** B, F, K
+- **File học:** B, K
 
 ### Domain 2: Resilient Architectures (26% - ~17 câu)
 - **Mục tiêu:** Trả lời đúng 14-15/17 câu
 - **Tập trung:** High availability, fault tolerance, disaster recovery
-- **File học:** H, J, C, D, E, K
+- **File học:** C, D, E, K
 
 ### Domain 3: High-Performing Architectures (24% - ~16 câu)
 - **Mục tiêu:** Trả lời đúng 13-14/16 câu
 - **Tập trung:** Compute, storage, database, caching, CDN
-- **File học:** I, C, D, E, K
+- **File học:** C, D, E, K
 
 ### Domain 4: Cost-Optimized Architectures (20% - ~13 câu)
 - **Mục tiêu:** Trả lời đúng 10-12/13 câu
 - **Tập trung:** Pricing models, cost management, right-sizing
-- **File học:** G, C, D, E, K
+- **File học:** C, D, E, K
 
 **Điểm đỗ:** 720/1000 (~72%) → Cần đúng ~47-50/65 câu
 
@@ -98,7 +95,7 @@
 - [ ] Xem lại **M-keywords-mapping.md** mỗi ngày
 - [ ] Làm lại **K-kich-ban-thi.md** ít nhất 2 lần
 - [ ] Xem **L-quyet-dinh-nhanh.md** để nhớ decision trees
-- [ ] Ôn **O-so-sanh-nhanh.md** - các dịch vụ dễ nhầm lẫn
+- [ ] Ôn **Q-service-comparisons.md** - các dịch vụ dễ nhầm lẫn
 
 ### Trong Phòng Thi
 1. **Đọc kỹ câu hỏi:** Tìm keywords (cost-effective, serverless, highly available, etc.)
